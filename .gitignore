@@ -1,0 +1,8 @@
+node_modules/
+
+# credenciales: nunca al repositorio (usar .env.example como guia)
+.env
+
+# datos reales de estudiantes: nunca al repositorio
+data/*
+!data/estudiantes-ejemplo.json

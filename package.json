@@ -1,0 +1,21 @@
+{
+  "name": "chat-utap",
+  "version": "1.0.0",
+  "description": "Chat en tiempo real para la UTAP (Express + socket.io + Turso)",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch ./server/index.js",
+    "test": "node --test",
+    "seed": "node scripts/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@libsql/client": "^0.3.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "morgan": "1.10.0",
+    "socket.io": "4.7.2"
+  }
+}
